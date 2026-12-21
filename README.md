@@ -1,6 +1,15 @@
 # NPCI UPI Failure & Bank Latency Audit
 A read-only, statistics-only audit of point-in-time public disclosures.
 
+**Live app:** https://npci-upi-audit.streamlit.app
+
+## Key findings (November 2026)
+- 8 of 54 banks have IPO mandate TD rates significantly above the pooled 0.038% (exact binomial test, Holm-adjusted).
+- Median daily volume was 12% lower on 9–30 November than on 1–8 November; the cause isn't established.
+- 10 banks reported 24.25 hours of downtime, and the top 3 account for 61%. Banks not listed have unknown downtime.
+
+## Method
+Median, IQR, MAD, Wilson intervals, exact binomial tests, bootstrap and permutation procedures.
 ## Run
     pip install -r requirements.txt
     # the four Nov 2026 / FY25-26 workbooks are in data/
