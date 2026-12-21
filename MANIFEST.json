@@ -1,0 +1,183 @@
+{
+  "version": "2.0.0",
+  "files": {
+    "data/daily_stats_nov_2026.xlsx": {
+      "status": "LOCKED",
+      "sha256": "be661998bf70a7c5a23182f007c8329dadf657a0f19f99820446e7f1b6921688",
+      "size_bytes": 20229,
+      "sheet_names": [
+        "Product Statistics"
+      ],
+      "non_empty_rows": {
+        "Product Statistics": 32
+      }
+    },
+    "data/ipo_mandates_nov_2026.xlsx": {
+      "status": "LOCKED",
+      "sha256": "d4947784d2d1c69563d38a261bed03654d875494ec66f1e21fc4449cc077a985",
+      "size_bytes": 29012,
+      "sheet_names": [
+        "Product Statistics"
+      ],
+      "non_empty_rows": {
+        "Product Statistics": 55
+      }
+    },
+    "data/downtime_nov_2026.xlsx": {
+      "status": "LOCKED",
+      "sha256": "16baac90cb45d222d9b2ede372fdc8061c64146ef1a256963e61082087d970ca",
+      "size_bytes": 17597,
+      "sheet_names": [
+        "Product Statistics"
+      ],
+      "non_empty_rows": {
+        "Product Statistics": 11
+      }
+    },
+    "data/monthly_stats_fy25_26.xlsx": {
+      "status": "LOCKED",
+      "sha256": "29eb9036eed9275c4eb8bd079299e68af84bcb4efafb30671da3b78e22aab3ee",
+      "size_bytes": 18173,
+      "sheet_names": [
+        "Product Statistics"
+      ],
+      "non_empty_rows": {
+        "Product Statistics": 13
+      }
+    }
+  },
+  "qa": [
+    {
+      "dataset": "daily",
+      "check": "schema",
+      "status": "PASS",
+      "detail": "missing=[] unexpected=[]"
+    },
+    {
+      "dataset": "daily",
+      "check": "Total volume_mn",
+      "status": "PASS",
+      "detail": "delta=0.0000"
+    },
+    {
+      "dataset": "daily",
+      "check": "Total value_cr",
+      "status": "PASS",
+      "detail": "delta=0.0000"
+    },
+    {
+      "dataset": "daily",
+      "check": "baseline volume_mn",
+      "status": "PASS",
+      "detail": "got 24715.000000000004, expected 24715.0"
+    },
+    {
+      "dataset": "daily",
+      "check": "baseline value_cr",
+      "status": "PASS",
+      "detail": "got 3112916.56, expected 3112916.56"
+    },
+    {
+      "dataset": "daily",
+      "check": "sanitized cells",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "dataset": "ipo",
+      "check": "schema",
+      "status": "PASS",
+      "detail": "missing=[] unexpected=[]"
+    },
+    {
+      "dataset": "ipo",
+      "check": "share sum = 100",
+      "status": "PASS",
+      "detail": "0 exception(s)"
+    },
+    {
+      "dataset": "ipo",
+      "check": "Total mandates",
+      "status": "WARN",
+      "detail": "expected 1 Total row, found 0"
+    },
+    {
+      "dataset": "ipo",
+      "check": "baseline banks",
+      "status": "PASS",
+      "detail": "got 54, expected 54"
+    },
+    {
+      "dataset": "ipo",
+      "check": "sanitized cells",
+      "status": "PASS",
+      "detail": "1"
+    },
+    {
+      "dataset": "downtime",
+      "check": "schema",
+      "status": "PASS",
+      "detail": "missing=[] unexpected=[]"
+    },
+    {
+      "dataset": "downtime",
+      "check": "HH:MM parse",
+      "status": "PASS",
+      "detail": "0 malformed/null kept as NaN"
+    },
+    {
+      "dataset": "downtime",
+      "check": "Total incidents",
+      "status": "WARN",
+      "detail": "expected 1 Total row, found 0"
+    },
+    {
+      "dataset": "downtime",
+      "check": "baseline banks",
+      "status": "PASS",
+      "detail": "got 10, expected 10"
+    },
+    {
+      "dataset": "downtime",
+      "check": "baseline incidents",
+      "status": "PASS",
+      "detail": "got 15, expected 15"
+    },
+    {
+      "dataset": "downtime",
+      "check": "baseline hours",
+      "status": "PASS",
+      "detail": "got 24.25, expected 24.25"
+    },
+    {
+      "dataset": "downtime",
+      "check": "sanitized cells",
+      "status": "PASS",
+      "detail": "0"
+    },
+    {
+      "dataset": "monthly",
+      "check": "schema",
+      "status": "PASS",
+      "detail": "missing=[] unexpected=[]"
+    },
+    {
+      "dataset": "monthly",
+      "check": "Total volume_mn",
+      "status": "WARN",
+      "detail": "expected 1 Total row, found 0"
+    },
+    {
+      "dataset": "monthly",
+      "check": "Total value_cr",
+      "status": "WARN",
+      "detail": "expected 1 Total row, found 0"
+    },
+    {
+      "dataset": "monthly",
+      "check": "sanitized cells",
+      "status": "PASS",
+      "detail": "6"
+    }
+  ]
+}
